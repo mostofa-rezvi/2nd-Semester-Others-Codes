@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Online Registration Form</title>
+    </head>
+    <body>
+        <h1>Online Registration Form</h1>
+        <form action="#" method="post">
+
+            <!-- Name -->
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname"
+                placeholder="Enter full name" required minlength="3"
+                maxlength="50"><br><br>
+
+            <!-- Username -->
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username" required
+                pattern="[A-Za-z0-9_]{5,15}"
+                title="5-15 characters (letters, numbers, underscores only)"><br><br>
+
+            <!-- Email -->
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <!-- Password -->
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required
+                minlength="6" maxlength="20"><br><br>
+
+            <!-- Confirm Password -->
+            <label for="confirmpassword">Confirm Password:</label><br>
+            <input type="password" id="confirmpassword" name="confirmpassword"
+                required><br><br>
+
+            <!-- Phone Number -->
+            <label for="phone">Phone:</label><br>
+            <input type="tel" id="phone" name="phone" required
+                pattern="[0-9]{11}" title="Enter 11 digit phone number"><br><br>
+
+            <!-- Date of Birth -->
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <!-- Age -->
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" required min="18"
+                max="100"><br><br>
+
+            <!-- Gender -->
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male" required>
+            Male
+            <input type="radio" id="female" name="gender" value="female"> Female
+            <input type="radio" id="other" name="gender" value="other"> Other
+            <br><br>
+
+            <!-- Address -->
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="3" cols="30"
+                required></textarea><br><br>
+
+            <!-- Country -->
+            <label for="country">Country:</label><br>
+            <select id="country" name="country" required>
+                <option value>--Select Country--</option>
+                <option value="bd">Bangladesh</option>
+                <option value="in">India</option>
+                <option value="pk">Pakistan</option>
+                <option value="us">USA</option>
+                <option value="uk">UK</option>
+            </select><br><br>
+
+            <!-- Photo Upload -->
+            <label for="photo">Upload Photo:</label><br>
+            <input type="file" id="photo" name="photo" accept="image/*"
+                required><br><br>
+
+            <!-- Website -->
+            <label for="website">Personal Website:</label><br>
+            <input type="url" id="website" name="website"
+                placeholder="www.duckduckgo.com"><br><br>
+
+            <!-- Favorite Color -->
+            <label for="color">Favorite Color:</label><br>
+            <input type="color" id="color" name="color"><br><br>
+
+            <!-- Experience -->
+            <label for="experience">Experience (0-10 years):</label><br>
+            <input type="range" id="experience" name="experience" min="0"
+                max="10"><br><br>
+
+            <!-- Agree Button -->
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the terms and
+                conditions</label><br><br>
+
+            <!-- Submit & Reset -->
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+
+        </form>
+    </body>
+</html>
